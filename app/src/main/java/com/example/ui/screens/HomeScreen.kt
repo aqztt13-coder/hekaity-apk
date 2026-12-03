@@ -52,6 +52,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
@@ -97,8 +98,8 @@ fun HomeScreen(
             .fillMaxSize()
             .background(CreamBackground)
             .testTag("home_screen_list"),
-        contentPadding = PaddingValues(top = 12.dp, bottom = 28.dp),
-        verticalArrangement = Arrangement.spacedBy(20.dp)
+        contentPadding = PaddingValues(top = 12.dp, bottom = 32.dp),
+        verticalArrangement = Arrangement.spacedBy(22.dp)
     ) {
         // 1. Playful Hero Greeting + Circular Mascot Avatars
         item {
@@ -144,7 +145,10 @@ fun HomeScreen(
         // 5. "قصص لكل عمر" Section (4 colorful vertical cards)
         item {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Column(modifier = Modifier.padding(horizontal = 16.dp)) {
+                Column(
+                    modifier = Modifier.padding(horizontal = 16.dp),
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
                     Text(
                         text = stringResource(R.string.home_age_section_title),
                         style = MaterialTheme.typography.headlineMedium,
@@ -279,7 +283,12 @@ private fun InteractiveAdventuresSection(
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Column(modifier = Modifier.weight(1f)) {
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .padding(end = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(6.dp)
@@ -329,6 +338,7 @@ private fun InteractiveAdventuresSection(
                 Card(
                     modifier = Modifier
                         .width(248.dp)
+                        .height(228.dp)
                         .clip(RoundedCornerShape(26.dp))
                         .clickable { onStoryClick(story) }
                         .testTag("interactive_card_${story.id}"),
@@ -337,11 +347,11 @@ private fun InteractiveAdventuresSection(
                     border = BorderStroke(2.dp, story.accent.primary.copy(alpha = 0.35f)),
                     elevation = CardDefaults.cardElevation(defaultElevation = 3.dp)
                 ) {
-                    Column {
+                    Column(modifier = Modifier.fillMaxSize()) {
                         Box(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .height(126.dp)
+                                .height(124.dp)
                         ) {
                             StorySceneIllustration(
                                 sceneType = scene,
@@ -378,8 +388,10 @@ private fun InteractiveAdventuresSection(
                         }
 
                         Column(
-                            modifier = Modifier.padding(14.dp),
-                            verticalArrangement = Arrangement.spacedBy(6.dp)
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(horizontal = 14.dp, vertical = 12.dp),
+                            verticalArrangement = Arrangement.SpaceBetween
                         ) {
                             Text(
                                 text = story.title,
@@ -625,7 +637,7 @@ private fun AgeGroupVerticalCard(
     Card(
         modifier = Modifier
             .width(146.dp)
-            .height(194.dp)
+            .height(198.dp)
             .clip(RoundedCornerShape(26.dp))
             .clickable(onClick = onClick)
             .testTag("age_card_${ageGroup.name.lowercase()}"),
@@ -662,14 +674,16 @@ private fun AgeGroupVerticalCard(
                     text = ageGroup.label,
                     style = MaterialTheme.typography.titleMedium,
                     color = PureWhite,
-                    fontWeight = FontWeight.ExtraBold
+                    fontWeight = FontWeight.ExtraBold,
+                    textAlign = TextAlign.Center
                 )
                 Text(
                     text = ageGroup.tagline,
                     style = MaterialTheme.typography.labelSmall,
                     color = PureWhite.copy(alpha = 0.92f),
                     maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
+                    overflow = TextOverflow.Ellipsis,
+                    textAlign = TextAlign.Center
                 )
             }
 
