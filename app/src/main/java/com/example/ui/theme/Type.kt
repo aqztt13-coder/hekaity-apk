@@ -9,11 +9,11 @@ import androidx.compose.ui.unit.sp
 import com.example.R
 
 val BlabelooFontFamily = FontFamily(
-    Font(R.font.blabeloo, FontWeight.Normal),
-    Font(R.font.blabeloo, FontWeight.Medium),
-    Font(R.font.blabeloo, FontWeight.SemiBold),
-    Font(R.font.blabeloo, FontWeight.Bold),
-    Font(R.font.blabeloo, FontWeight.ExtraBold),
+    Font(R.font.balabelo, FontWeight.Normal),
+    Font(R.font.balabelo, FontWeight.Medium),
+    Font(R.font.balabelo, FontWeight.SemiBold),
+    Font(R.font.balabelo, FontWeight.Bold),
+    Font(R.font.balabelo, FontWeight.ExtraBold),
 )
 
 val HekayatiTypography = Typography(
