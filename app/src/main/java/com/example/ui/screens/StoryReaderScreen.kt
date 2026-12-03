@@ -91,6 +91,7 @@ import com.example.data.QuizQuestion
 import com.example.data.Story
 import com.example.ui.illustrations.MascotAvatar
 import com.example.ui.illustrations.StorySceneIllustration
+import com.example.ui.theme.BlabelooFontFamily
 import com.example.ui.theme.CoralPink
 import com.example.ui.theme.CreamBackground
 import com.example.ui.theme.CreamBorder
@@ -425,7 +426,7 @@ fun StoryReaderScreen(
                     )
                 }
 
-                // Story Text Paper Card
+                // Story Text Paper Card (Uses BlabelooFontFamily ONLY here)
                 Surface(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(26.dp),
@@ -436,6 +437,7 @@ fun StoryReaderScreen(
                     Text(
                         text = currentPage.text,
                         style = MaterialTheme.typography.bodyLarge.copy(
+                            fontFamily = BlabelooFontFamily,
                             fontSize = fontSizeSp.sp,
                             lineHeight = (fontSizeSp * 1.72f).sp,
                             fontWeight = FontWeight.Medium
