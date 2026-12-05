@@ -1,0 +1,6 @@
+{
+  "name": "حكايتي",
+  "description": "تطبيق قصص أطفال عربية مصورة وتفاعلية مع القراءة الصوتية ومبتكر القصص الذكي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

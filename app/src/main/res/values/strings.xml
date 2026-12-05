@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">حكايتي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_maker">ابتكر قصة</string>
+    <string name="nav_progress">التقدم</string>
+
+    <string name="home_hero_tagline">نقرأ، نتخيل، ونكبر سوا</string>
+    <string name="home_welcome_prefix">أهلاً يا</string>
+    <string name="home_stats_stories">قصة مقروءة</string>
+    <string name="home_stats_stars">نجمة</string>
+    <string name="home_stats_streak">أيام متتالية</string>
+    <string name="home_age_section_title">قصص لكل عمر</string>
+    <string name="home_age_section_subtitle">اختر الفئة العمرية المناسبة لطفلك</string>
+    <string name="home_interactive_section_title">مغامرة تفاعلية</string>
+    <string name="home_interactive_section_subtitle">أنت البطل! اختر طريقك واكتشف نهايات مختلفة</string>
+    <string name="home_featured_badge">كل أسبوع مغامرة جديدة</string>
+    <string name="home_featured_cta">اقرأ المغامرة الآن</string>
+    <string name="home_parent_card_title">تطبيق واحد يتابع كل إنجاز صغير</string>
+    <string name="home_parent_card_cta">عرض كل الإنجازات</string>
+
+    <string name="library_title">مكتبة حكايتي</string>
+    <string name="library_search_hint">ابحث عن قصة أو بطل...</string>
+    <string name="library_favorites_only">المفضلة</string>
+    <string name="library_interactive_only">مغامرات تفاعلية</string>
+    <string name="library_filter_all">الكل</string>
+    <string name="library_empty_title">لا توجد قصص مطابقة</string>
+    <string name="library_empty_subtitle">جرّب تغيير الفلتر أو ابتكر قصتك الخاصة!</string>
+    <string name="library_custom_badge">قصتي</string>
+    <string name="library_interactive_badge">تفاعلية</string>
+    <string name="library_completed_badge">مكتملة</string>
+    <string name="library_load_more">عرض المزيد</string>
+
+    <string name="reader_listen">استمع للقصة</string>
+    <string name="reader_pause">إيقاف القراءة</string>
+    <string name="reader_next">التالي</string>
+    <string name="reader_previous">السابق</string>
+    <string name="reader_finish">أنهيت القصة!</string>
+    <string name="reader_finish_adventure">أنهيت المغامرة!</string>
+    <string name="reader_replay_adventure">أعد المغامرة وجرّب طريقاً آخر</string>
+    <string name="reader_bedtime_mode">وضع قبل النوم</string>
+    <string name="reader_sound_on">المؤثرات مفعلة</string>
+    <string name="reader_sound_off">المؤثرات صامتة</string>
+    <string name="reader_quiz_title">تحدي نهاية القصة</string>
+    <string name="reader_quiz_subtitle">أجب عن سؤالين سريعين لتكسب 10 نجوم إضافية!</string>
+    <string name="reader_quiz_next">السؤال التالي</string>
+    <string name="reader_quiz_finish">عرض النتيجة والمكافأة</string>
+    <string name="reader_celebration_title">أحسنت يا بطل!</string>
+    <string name="reader_celebration_stars">لقد كسبت 15 نجمة ذهبية جديدة</string>
+    <string name="reader_celebration_back">العودة للمكتبة</string>
+    <string name="reader_celebration_again">قراءة مرة أخرى</string>
+    <string name="reader_tts_unavailable">الصوت العربي غير مثبت على هذا الجهاز حالياً</string>
+
+    <string name="maker_title">ابتكر قصتك السحرية</string>
+    <string name="maker_subtitle">ثلاث خطوات بسيطة لصناعة حكاية باسم طفلك</string>
+    <string name="maker_step_hero">1. اختر البطل</string>
+    <string name="maker_step_setting">2. اختر المكان</string>
+    <string name="maker_step_moral">3. الدرس واسم الطفل</string>
+    <string name="maker_child_name_label">اسم الطفل بطل الحكاية</string>
+    <string name="maker_child_name_hint">مثال: سارة أو عمر</string>
+    <string name="maker_generate_btn">ابتكر قصتي الآن</string>
+    <string name="maker_offline_btn">إنشاء فوري بدون إنترنت</string>
+    <string name="maker_loading_title">ننسج حكايتك بين النجوم...</string>
+    <string name="maker_loading_subtitle">لحظات قليلة وستكون القصة المصورة جاهزة</string>
+    <string name="maker_save_btn">حفظ في مكتبتي</string>
+    <string name="maker_saved_btn">تم الحفظ في مكتبتي</string>
+    <string name="maker_read_now_btn">اقرأ القصة الآن</string>
+    <string name="maker_create_another_btn">ابتكار قصة جديدة</string>
+
+    <string name="progress_title">التقدم والإنجازات</string>
+    <string name="progress_edit_profile">تعديل ملف الطفل</string>
+    <string name="progress_completed_stories">القصص المكتملة</string>
+    <string name="progress_reading_minutes">دقائق القراءة</string>
+    <string name="progress_stars_earned">النجوم المكتسبة</string>
+    <string name="progress_streak_days">سلسلة الأيام</string>
+    <string name="progress_badges_title">الأوسمة والشارات</string>
+    <string name="progress_save_profile">حفظ التعديلات</string>
+    <string name="progress_cancel">إلغاء</string>
+    <string name="progress_age_label">عمر الطفل (بالسنوات)</string>
+</resources>
